@@ -60,9 +60,12 @@ layout: default
       <em>{{ pub.venue }}</em>, {{ pub.year }}
       {% if pub.note %}<br>{{ pub.note }}{% endif %}
       <br>
-      {% if pub.arxiv %}<a href="{{ pub.arxiv }}">arxiv</a> /{% endif %}
-      {% if pub.code %}<a href="{{ pub.code }}">code</a> /{% endif %}
-      {% if pub.website %}<a href="{{ pub.website }}">website</a> /{% endif %}
+      {%- capture links -%}
+        {% if pub.arxiv %}<a href="{{ pub.arxiv }}">arXiv</a>|{% endif %}
+        {% if pub.code %}<a href="{{ pub.code }}">code</a>|{% endif %}
+        {% if pub.website %}<a href="{{ pub.website }}">project page</a>|{% endif %}
+      {%- endcapture -%}
+      {{ links | split: "|" | join: " / " }}
     </td>
   </tr>
   {% endfor %}
