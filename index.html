@@ -1,0 +1,98 @@
+---
+layout: default
+---
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+  <tr style="padding:0px">
+    <td style="padding:2.5%;width:60%;vertical-align:middle">
+      <h1>{{ site.name }}</h1>
+      <p>
+        I am a Ph.D. student at the <a href="https://gsai.kaist.ac.kr/">Kim Jaechul Graduate School of AI</a> at
+        <a href="https://www.kaist.ac.kr/">KAIST</a>, where I work on computer vision and robotics.
+        My advisor is <a href="https://cvlab.kaist.ac.kr/members/faculty">Seungryong Kim</a>.
+      </p>
+      <p>
+        My research interests lie at the intersection of computer vision and robotics, with a focus on building
+        robust and generalizable visual intelligence for real-world environments. My previous work spans
+        visual correspondence, image restoration, and multi-view 3D understanding. I am now extending these
+        directions to embodied robot foundation models.
+      </p>
+      <p>
+        I received an MS in Computer Science and Engineering from <a href="https://www.korea.edu/">Korea University</a>
+        in 2026, and a BS in Electrical Engineering from Korea University in 2023.
+      </p>
+      <p style="text-align:center">
+        <a href="mailto:{{ site.email }}">Email</a> &nbsp;/&nbsp;
+        <a href="https://github.com/{{ site.github }}">GitHub</a> &nbsp;/&nbsp;
+        {% if site.scholar %}<a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a> &nbsp;/&nbsp;{% endif %}
+        <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
+        {% if site.cv %}&nbsp;/&nbsp; <a href="{{ site.cv }}">CV</a>{% endif %}
+      </p>
+    </td>
+    <td style="padding:2.5%;width:40%;max-width:40%">
+      <img style="width:100%;max-width:100%" alt="profile photo" src="{{ site.baseurl }}/{{ site.avatar }}">
+    </td>
+  </tr>
+</table>
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+  <tr>
+    <td style="padding:2.5%;width:100%;vertical-align:middle">
+      <h2>Research</h2>
+      <p>
+        I'm interested in computer vision, robotics, generative models, and 3D understanding.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+  {% for pub in site.data.publications %}
+  <tr>
+    <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">
+      <img src="{{ site.baseurl }}/tn/{{ pub.image }}" alt="{{ pub.title }}" style="width:auto; height:auto; max-width:100%;" />
+    </td>
+    <td style="padding:2.5%;width:75%;vertical-align:middle">
+      <h3>{{ pub.title }}</h3>
+      <br>
+      {{ pub.authors }}
+      <br>
+      <em>{{ pub.venue }}</em>, {{ pub.year }}
+      {% if pub.note %}<br>{{ pub.note }}{% endif %}
+      <br>
+      {% if pub.arxiv %}<a href="{{ pub.arxiv }}">arxiv</a> /{% endif %}
+      {% if pub.code %}<a href="{{ pub.code }}">code</a> /{% endif %}
+      {% if pub.website %}<a href="{{ pub.website }}">website</a> /{% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+
+<br>
+<br>
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+  <tr>
+    <td style="padding:2.5%;width:100%;vertical-align:middle">
+      <h2>Collaborative Projects</h2>
+      <p>
+        Industry collaborations I have worked on.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+  {% for proj in site.data.projects %}
+  <tr>
+    <td style="padding:1.5% 2.5%;width:70%;vertical-align:top">
+      <h3>{{ proj.title }}</h3>
+      <br>
+      <em>{{ proj.partner }}</em>
+    </td>
+    <td style="padding-left:2.5%;padding-right:2.5%;width:30%;vertical-align:top;text-align:right">
+      {{ proj.dates }}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
