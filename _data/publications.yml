@@ -3,13 +3,13 @@
 
 - title: "GARD: Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction"
   image: gard.jpg
-  authors: "<strong>Jin Hyeon Kim</strong>, Jaeeun Lee, Claire Kim, Kyoungjin Oh, Paul Hyunbin Cho, Jaewon Min, Yeji Choi, Jihye Park, Hyunhee Park, Minkyu Park, Seungryong Kim"
+  authors: "<strong>Jin Hyeon Kim</strong>*, Jaeeun Lee*, Claire Kim, Kyoungjin Oh, Paul Hyunbin Cho, Jaewon Min, Yeji Choi, Jihye Park, Hyunhee Park, Minkyu Park, Seungryong Kim"
   venue: "Under review at NeurIPS"
   year: 2026
   arxiv: https://arxiv.org/abs/2605.26230
   code: https://github.com/cvlab-kaist/GARD
   website: https://cvlab-kaist.github.io/GARD/
-  note:
+  note: "*equal contribution"
 
 - title: "Text-Aware Image Restoration with Diffusion Models"
   image: tair.jpg
