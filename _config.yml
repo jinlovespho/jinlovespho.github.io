@@ -3,17 +3,17 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: TODO
-middle_name: # optional; leave blank if none
-last_name: TODO
+first_name: Jin Hyeon
+middle_name:
+last_name: Kim
 contact_note: >
-  TODO — optional note on the best way to reach you (shown on the contact icons).
+  The fastest way to reach me is email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  TODO — one line describing you; this is the text search engines show under your site name.
+  Ph.D. student at the Kim Jaechul Graduate School of AI, KAIST, working on computer vision and robotics — visual correspondence, image restoration, multi-view 3D understanding, and embodied robot foundation models.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: computer vision, machine learning, generative models, video restoration, academic website
+keywords: computer vision, robotics, image restoration, multi-view 3D, visual correspondence, diffusion models, KAIST
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -355,8 +355,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [TODO] # your surname, so your name is bolded in the publication list
-  first_name: [TODO, T.] # all forms your given name appears in, e.g. [Jinho, J.]
+  last_name: [Kim]
+  first_name: [Jin Hyeon, Jin-Hyeon, JinHyeon, J. H., Jin]
 
   style: apa
   locale: en

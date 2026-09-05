@@ -1,53 +1,103 @@
 # Source for the /cv/ page (rendered by rendercv — see cv_format in _pages/cv.md).
-# Delete any section you do not need; the page only renders what is present here.
 cv:
-  name: TODO Your Name
-  label: TODO e.g. M.S. Student in Computer Vision
-  email: msjchr922@gmail.com
-  location: TODO City, Country
+  name: Jin Hyeon Kim
+  label: Ph.D. Student in AI, KAIST
+  email: msjchr@kaist.ac.kr
+  location: Seoul, South Korea
   image: ""
-  summary: TODO one or two sentences — the same pitch as your about page, compressed.
+  summary: >-
+    Ph.D. student at the Kim Jaechul Graduate School of AI, KAIST, advised by Prof. Seungryong Kim.
+    My research sits at the intersection of computer vision and robotics, building robust and
+    generalizable visual intelligence for real-world environments — visual correspondence, image
+    restoration, multi-view 3D understanding, and now embodied robot foundation models.
 
   social_networks:
     - network: GitHub
       username: jinlovespho
-    # - network: LinkedIn
-    #   username: TODO
+    - network: LinkedIn
+      username: jinlovespho
 
   sections:
     Education:
-      - institution: TODO University
-        location: TODO City, Country
-        url: https://example.edu/
-        area: TODO e.g. Computer Science
-        studyType: TODO e.g. M.S.
-        start_date: 2024
+      - institution: KAIST, Kim Jaechul Graduate School of AI
+        location: Seoul, South Korea
+        url: https://gsai.kaist.ac.kr/
+        area: Artificial Intelligence
+        studyType: Ph.D.
+        start_date: 2026-03
         end_date: present
         highlights:
-          - TODO advisor, lab, thesis topic, or GPA if you want it shown.
+          - Advised by Prof. Seungryong Kim.
 
-    Experience:
-      - company: TODO Lab / Company
-        position: TODO Research Intern
-        location: TODO City, Country
+      - institution: Korea University
+        location: Seoul, South Korea
+        url: https://www.korea.edu/
+        area: Computer Science and Engineering
+        studyType: M.S.
+        start_date: 2023-03
+        end_date: 2026-02
+
+      - institution: Korea University
+        location: Seoul, South Korea
+        url: https://www.korea.edu/
+        area: Electrical Engineering
+        studyType: B.S.
+        start_date: 2020-03
+        end_date: 2023-02
+
+    Collaborative Projects:
+      - company: MaumAI
+        position: Physical AI Robot Foundation Model Flagship Model
+        location: South Korea
+        start_date: 2026-07
+        end_date: present
+
+      - company: Samsung Electronics
+        position: Multi-view Image Restoration
+        location: South Korea
+        start_date: 2026-01
+        end_date: present
+
+      - company: Samsung Electronics
+        position: Text-Aware Image Restoration
+        location: South Korea
         start_date: 2025-01
-        end_date: 2025-06
-        summary: TODO one line on what the role was.
-        highlights:
-          - TODO a concrete result, with a number where you have one.
+        end_date: 2025-10
+
+      - company: PlantyNet
+        position: Deepfake Detection Systems and OCR-based Text Extraction
+        location: South Korea
+        start_date: 2024-11
+        end_date: 2025-05
+
+      - company: LIG Nex1
+        position: Research and Development of Deep Learning based on Efficient Heterogeneous Computing
+        location: South Korea
+        start_date: 2023-03
+        end_date: 2024-09
+
+      - company: Samsung Electro-Mechanics
+        position: Development of Multi-Modal Adaptive Deep Learning Models
+        location: South Korea
+        start_date: 2022-07
+        end_date: 2023-04
 
     Skills:
-      - name: Languages & Frameworks
+      - name: Programming
         icon: fa-solid fa-code
-        keywords: "Python, PyTorch, CUDA, C++"
+        keywords: "Python, C++, HTML"
+
+      - name: Frameworks & Tools
+        icon: fa-solid fa-screwdriver-wrench
+        keywords: "PyTorch, Hugging Face, OpenCV, Weights & Biases"
 
       - name: Research areas
         icon: fa-solid fa-hashtag
-        keywords: "TODO e.g. generative models, video restoration, 3D vision"
+        keywords: "Computer vision, robotics, visual correspondence, image restoration, multi-view 3D understanding, embodied foundation models"
 
     Languages:
       - name: Korean
-        summary: "Native speaker"
+        summary: "Native"
 
       - name: English
-        summary: "TODO proficiency"
+        summary: "Native-level fluency"

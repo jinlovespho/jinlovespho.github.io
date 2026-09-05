@@ -2,15 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: TODO — affiliation, lab, and advisor. e.g. <a href='#'>M.S. student, School of Computing, KAIST</a>
+subtitle: Ph.D. student, <a href='https://gsai.kaist.ac.kr/'>Kim Jaechul Graduate School of AI</a>, KAIST. Advised by Prof. Seungryong Kim.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>TODO: office / department</p>
-    <p>TODO: city, country</p>
+    <p>Kim Jaechul Graduate School of AI</p>
+    <p>KAIST</p>
+    <p>Seoul, South Korea</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -24,8 +25,8 @@ latest_posts:
   enabled: false
 ---
 
-TODO — write two or three short paragraphs here.
+I am a Ph.D. student at the [Kim Jaechul Graduate School of AI](https://gsai.kaist.ac.kr/), KAIST, advised by Prof. Seungryong Kim. I received my M.S. in Computer Science and Engineering from Korea University in February 2026, and my B.S. in Electrical Engineering from Korea University before that.
 
-A useful shape for the first paragraph: who you are, where you are, who you work with, and what you work on. For the second: what you are currently interested in, phrased as questions you want to answer rather than a list of keywords. Keep it under about 150 words — this is the part people actually read.
+My research interests lie at the intersection of **computer vision and robotics**, with a focus on building robust and generalizable visual intelligence for real-world environments. My previous work spans visual correspondence, image restoration, and multi-view 3D understanding. I am now extending these directions to **embodied robot foundation models**.
 
-Drop your photo in `assets/img/prof_pic.jpg` (a square crop works best), and your CV PDF in `assets/pdf/cv.pdf`.
+Feel free to reach out if you would like to talk about any of this.
