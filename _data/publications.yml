@@ -27,7 +27,7 @@
   title: "UniT: Unified Diffusion Transformer for High-Fidelity Text-Aware Image Restoration"
   image: /tn/unit.jpg
   authors: "Jin Hyeon Kim, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jaeeun Lee, Jihye Park, Yeji Choi, Seungryong Kim"
-  venue: "AAAI (under review)"
+  venue: "Under-review"
   year: 2025
   arxiv: https://arxiv.org/abs/2512.08922
   code: https://github.com/cvlab-kaist/UniT
@@ -51,7 +51,7 @@
   venue: "CVPR 2025"
   year: 2025
   booktitle: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
-  award: "Highlight"
+  award: "(Highlight)"
   arxiv: https://arxiv.org/abs/2412.09072
   code: https://github.com/cvlab-kaist/ZeroCo
   website: https://cvlab-kaist.github.io/ZeroCo/
