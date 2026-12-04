@@ -18,15 +18,15 @@ Or edit the files directly:
 |---|---|
 | Name, bio (Markdown), photo, links | `_config.yml` |
 | News (all shown, newest first; `**bold**` works) | `_data/news.yml` |
-| Publications (status, venue, links; BibTeX is generated) | `_data/publications.yml` |
+| Publications (venue text, links; BibTeX is generated) | `_data/publications.yml` |
 | Education | `_data/education.yml` |
 | Industry projects | `_data/projects.yml` |
 | Layout | `index.html`, `_layouts/default.html` |
 | Colors and type | `style.scss` |
 | Year filter, BibTeX dialog | `assets/main.js` |
 
-Your name is bolded in author lists automatically. Paper `status` is `published`,
-`under-review` (adds "(under review)" after the venue) or `preprint`. Figures live in `tn/`,
+Your name is bolded in author lists automatically. A paper's `venue` is shown exactly as written
+(e.g. "NeurIPS 2026 (under review)"); if it mentions review, arXiv or preprint, its BibTeX is `@misc`. Figures live in `tn/`,
 photos and logos in `images/`; data files reference them as `/tn/x.jpg` and `/images/x.jpg`.
 
 GitHub Pages builds with an old Sass compiler: avoid modern CSS syntax such as `rgb(0 0 0 / 35%)`

@@ -117,19 +117,10 @@ content:
         type: text
         required: true
         description: Comma-separated. Your name is bolded automatically. Add * after a name for equal contribution.
-      - name: status
-        label: Status
-        type: select
-        required: true
-        options:
-          values:
-            - { value: published, label: Published / accepted }
-            - { value: under-review, label: Under review }
-            - { value: preprint, label: Preprint (arXiv only) }
       - name: venue
-        label: Venue
+        label: Venue / status
         type: string
-        description: e.g. CVPR 2025. "Under review" adds "(under review)" after it; preprints show "arXiv preprint" if left blank.
+        description: Shown exactly as written, e.g. "CVPR 2025", "NeurIPS 2026 (under review)" or "arXiv preprint". Mentioning review, arXiv or preprint makes its BibTeX a @misc entry.
       - name: year
         label: Year
         type: number
@@ -142,7 +133,7 @@ content:
       - name: booktitle
         label: BibTeX booktitle
         type: string
-        description: Optional full venue name for BibTeX of published papers. Defaults to Venue.
+        description: Optional full venue name for BibTeX of published papers. Defaults to Venue / status.
       - name: image
         label: Figure
         type: image

@@ -59,6 +59,9 @@ layout: default
     {%- assign main_link = pub.website | default: pub.arxiv %}
     {%- assign eprint = pub.arxiv | split: "/" | last %}
     {%- assign pdf = pub.arxiv | replace: "/abs/", "/pdf/" %}
+    {%- assign v = pub.venue | downcase %}
+    {%- assign published = true %}
+    {%- if v contains "review" or v contains "arxiv" or v contains "preprint" %}{% assign published = false %}{% endif %}
     {%- assign bib_authors = pub.authors | strip_html | remove: "*" | split: ", " | join: " and " %}
     <article class="publication" id="{{ pub.id }}" data-year="{{ pub.year }}" aria-labelledby="title-{{ pub.id }}">
       <div class="publication-visual">
@@ -68,9 +71,7 @@ layout: default
         <h3 id="title-{{ pub.id }}"><a href="{{ main_link }}" {{ ext }}>{{ pub.title }}</a></h3>
         <p class="authors">{{ pub.authors | replace: site.name, me }}</p>
         <p class="venue">
-          {%- if pub.status == "under-review" %}{{ pub.venue }} (under review)
-          {%- elsif pub.status == "preprint" %}{{ pub.venue | default: "arXiv preprint" }}
-          {%- else %}{{ pub.venue }}{% endif %}
+          {{ pub.venue }}
           {%- if pub.award %} <span class="award">{{ pub.award }}</span>{% endif %}
         </p>
         <div class="paper-links">
@@ -88,10 +89,10 @@ layout: default
           {%- endif %}
           <button class="pill citation-button" data-citation="{{ pub.id }}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2"/></svg>BibTeX</button>
         </div>
-        <template id="citation-{{ pub.id }}">@{% if pub.status == "published" %}inproceedings{% else %}misc{% endif %}{ {{- pub.id }}{{ pub.year }},
+        <template id="citation-{{ pub.id }}">@{% if published %}inproceedings{% else %}misc{% endif %}{ {{- pub.id }}{{ pub.year }},
   title = { {{- pub.title -}} },
   author = { {{- bib_authors -}} },
-  {%- if pub.status == "published" %}
+  {%- if published %}
   booktitle = { {{- pub.booktitle | default: pub.venue -}} },
   {%- endif %}
   year = { {{- pub.year -}} },
