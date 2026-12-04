@@ -40,7 +40,7 @@
   image: /tn/geoface.jpg
   image_position: left
   authors: "Yeji Choi, Jinhyeok Choi, Jaewon Min, Minkyung Kwon, Jin Hyeon Kim, Seungryong Kim"
-  venue: "Preprint 2026"
+  venue: "arXiv 2026"
   year: 2026
   code: https://github.com/cvlab-kaist/GeoFace
   website: https://cvlab-kaist.github.io/GeoFace/
@@ -50,7 +50,7 @@
   title: "UniT: Unified Diffusion Transformer for High-Fidelity Text-Aware Image Restoration"
   image: /tn/unit.jpg
   authors: "Jin Hyeon Kim, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jaeeun Lee, Jihye Park, Yeji Choi, Seungryong Kim"
-  venue: "Under-review"
+  venue: "arXiv 2026"
   year: 2025
   arxiv: https://arxiv.org/abs/2512.08922
   code: https://github.com/cvlab-kaist/UniT
