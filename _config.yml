@@ -34,12 +34,20 @@ font_sizes:
   entry_detail: 14
   dates: 13.5
   footer: 12
+# Research-interest tags in the sidebar (leave the list empty to hide the block)
+interests:
+  - Visual correspondence
+  - Image restoration
+  - Multi-view 3D
+  - Robot foundation models
 section_titles:
   about: "Welcome to my homepage! 👋 🍜"
   news: News
   publications: Publications
   education: Education
   projects: Industry Projects
+  interests: Research interests
+  contact: Contact
 email: msjchr@kaist.ac.kr
 github: jinlovespho
 linkedin: jinlovespho

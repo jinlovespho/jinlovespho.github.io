@@ -38,13 +38,24 @@ img { display: block; max-width: 100%; }
 main.container { max-width: none; }
 .layout { display: grid; grid-template-columns: minmax(296px, 1fr) minmax(0, 940px) minmax(0, 1fr); align-items: start; padding-top: 56px; }
 .sidebar { position: sticky; top: 32px; width: 232px; margin-right: 64px; justify-self: end; }
-.avatar { width: var(--avatar-size, 220px); height: var(--avatar-size, 220px); border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 0 0 1px var(--line), 0 6px 18px rgba(0, 0, 0, 0.08); }
-.side-name { font-size: var(--fs-name, 24px); line-height: 1.25; margin: 18px 0 6px; }
-.side-role { color: var(--soft); font-size: var(--fs-role, 14.5px); line-height: 1.5; }
-.side-links { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 4px; }
-.side-links a, .side-links span { display: inline-flex; align-items: center; gap: 10px; padding-block: 3px; color: var(--ink); font-size: var(--fs-sidebar-links, 14.5px); }
-.side-links a:hover { color: var(--link); text-decoration: none; }
-.side-links svg { width: 16px; height: 16px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+// Sidebar: photo in a soft gradient ring, then name/role, research tags and contact blocks
+.avatar-ring { width: var(--avatar-size, 220px); height: var(--avatar-size, 220px); padding: 4px; border-radius: 50%; background: linear-gradient(140deg, #1767cf 0%, #5b9dff 45%, #cfe0fb 100%); box-shadow: 0 12px 30px rgba(23, 103, 207, 0.18); }
+.avatar { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 4px solid #fff; background: #fff; }
+.side-name { font-size: var(--fs-name, 24px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; margin: 22px 0 8px; }
+.side-role { color: var(--ink); font-size: var(--fs-role, 14.5px); font-weight: 500; line-height: 1.45; }
+.side-org { display: flex; align-items: center; gap: 7px; margin-top: 3px; color: var(--muted); font-size: var(--fs-role, 14.5px); line-height: 1.45; }
+.side-org svg, .side-contact svg { width: 16px; height: 16px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.side-block { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.side-label { margin-bottom: 10px; color: var(--muted); font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.side-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.side-tags li { padding: 4px 10px; border-radius: 999px; background: #eef3fb; color: #24466f; font-size: calc(var(--fs-sidebar-links, 14.5px) - 1.5px); font-weight: 500; line-height: 1.4; }
+.side-contact { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.side-contact a, .side-contact span { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: var(--fs-sidebar-links, 14.5px); overflow-wrap: anywhere; }
+.side-contact a:hover { color: var(--link); text-decoration: none; }
+.side-icons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.side-icons a { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid #d6dde7; border-radius: 50%; color: var(--ink); transition: background .15s, color .15s, border-color .15s; }
+.side-icons a:hover, .side-icons a:focus-visible { background: var(--ink); border-color: var(--ink); color: #fff; text-decoration: none; }
+.side-icons svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .main-col { min-width: 0; }
 .main-col > .section:first-child { margin-top: 0; }
 .bio p + p { margin-top: 10px; }
@@ -133,9 +144,13 @@ dialog pre { background: #f5f5f5; border-radius: 4px; padding: 16px; margin: 14p
   main.container { max-width: 760px; }
   .layout { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; }
   .sidebar { position: static; width: auto; margin-right: 0; justify-self: stretch; display: grid; grid-template-columns: 128px minmax(0, 1fr); column-gap: 24px; align-items: center; }
-  .avatar { width: 128px; height: 128px; grid-row: span 3; }
-  .side-name { margin: 0; }
-  .side-links { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 8px; }
+  .avatar-ring { width: 128px; height: 128px; padding: 3px; }
+  .avatar { border-width: 3px; }
+  .side-name { margin: 0 0 4px; }
+  .side-block { margin-top: 12px; padding-top: 10px; }
+  .side-label { display: none; }
+  .side-icons { margin-top: 8px; }
+  .side-icons a { width: 34px; height: 34px; }
 }
 @media (max-width: 720px) {
   .publication { grid-template-columns: 180px minmax(0, 1fr); gap: 20px; }
@@ -143,7 +158,8 @@ dialog pre { background: #f5f5f5; border-radius: 4px; padding: 16px; margin: 14p
 @media (max-width: 600px) {
   .container { width: calc(100% - 40px); }
   .sidebar { grid-template-columns: 88px minmax(0, 1fr); column-gap: 18px; }
-  .avatar { width: 88px; height: 88px; }
+  .avatar-ring { width: 88px; height: 88px; }
+  .sidebar { align-items: start; }
   .side-name { font-size: calc(var(--fs-name, 24px) - 3px); }
   .section { margin-top: 32px; }
   .news-list li { grid-template-columns: 52px minmax(0, 1fr); gap: 12px; font-size: calc(var(--news-size, 16px) - 1px); padding-block: 6px; }

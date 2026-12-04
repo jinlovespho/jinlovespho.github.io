@@ -21,7 +21,8 @@ Or edit the files directly:
 | News text size | `news_font_size` in `_config.yml` |
 | Profile photo size | `avatar_size` in `_config.yml` |
 | Other text sizes (name, headings, About heading, paper titles, …) | `font_sizes` in `_config.yml` |
-| Section headings (About, News, …) | `section_titles` in `_config.yml` |
+| Section headings (About, News, …, sidebar labels) | `section_titles` in `_config.yml` |
+| Research-interest tags (sidebar) | `interests` in `_config.yml` |
 | Publications (venue text, links; BibTeX is generated) | `_data/publications.yml` |
 | Education | `_data/education.yml` |
 | Industry projects | `_data/projects.yml` |
