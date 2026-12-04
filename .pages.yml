@@ -77,7 +77,7 @@ content:
         label: Date
         type: string
         required: true
-        description: e.g. 2026 or Dec 2026. Newest item goes first; the first 5 are shown.
+        description: e.g. 2026 or Dec 2026. Newest item goes first; every item is shown.
       - name: text
         label: Text
         type: string

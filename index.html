@@ -31,24 +31,13 @@ layout: default
   </div>
 </section>
 
-{%- assign news_shown = 5 %}
 <section id="news" class="section" aria-labelledby="news-title">
   <div class="section-heading"><h2 id="news-title">News</h2></div>
   <ul class="news-list">
-    {%- for item in site.data.news limit: news_shown %}
+    {%- for item in site.data.news %}
     <li><time>{{ item.date }}</time>{% assign t = item.text | markdownify | remove: "<p>" | remove: "</p>" | strip %}{% if item.paper %}<a href="#{{ item.paper }}">{{ t }}</a>{% else %}<span>{{ t }}</span>{% endif %}</li>
     {%- endfor %}
   </ul>
-  {%- if site.data.news.size > news_shown %}
-  <details class="earlier-news">
-    <summary>View earlier updates <span aria-hidden="true">+</span></summary>
-    <ul class="news-list">
-      {%- for item in site.data.news offset: news_shown %}
-      <li><time>{{ item.date }}</time>{% assign t = item.text | markdownify | remove: "<p>" | remove: "</p>" | strip %}{% if item.paper %}<a href="#{{ item.paper }}">{{ t }}</a>{% else %}<span>{{ t }}</span>{% endif %}</li>
-      {%- endfor %}
-    </ul>
-  </details>
-  {%- endif %}
 </section>
 
 {%- assign years = site.data.publications | map: "year" | uniq %}

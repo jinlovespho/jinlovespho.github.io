@@ -1,18 +1,20 @@
 - date: "2026"
-  text: "**GARD** released on arXiv."
+  text: "Started an internship at **MAUM AI** to extend my research into robotics !"
+- date: "2026"
+  text: "**GARD** accepted to **NeurIPS'2026** as a poster!"
   paper: gard
 - date: "2026"
-  text: "**TAIR** accepted to **ICLR 2026**."
+  text: "**TAIR** accepted to **ICLR 2026** as a poster!"
   paper: tair
 - date: "2025"
   text: "**UniT** released on arXiv."
   paper: unit
 - date: "2025"
-  text: "**FAL** accepted to **NeurIPS 2025**."
+  text: "**FAL** accepted to **NeurIPS 2025** as poster!"
   paper: fal
 - date: "2025"
-  text: "**ZeroCo** accepted to **CVPR 2025** (Highlight)."
+  text: "**ZeroCo** accepted to **CVPR 2025** as a highlight!"
   paper: zeroco
 - date: "2025"
-  text: "**MoA** accepted to **WACV 2025**."
+  text: "**MoA** accepted to **WACV 2025** as a poster!"
   paper: moa

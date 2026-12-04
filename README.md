@@ -17,7 +17,7 @@ Or edit the files directly:
 | What | Where |
 |---|---|
 | Name, bio (Markdown), photo, links | `_config.yml` |
-| News (first 5 shown; `**bold**` works) | `_data/news.yml` |
+| News (all shown, newest first; `**bold**` works) | `_data/news.yml` |
 | Publications (status, venue, links; BibTeX is generated) | `_data/publications.yml` |
 | Education | `_data/education.yml` |
 | Industry projects | `_data/projects.yml` |
