@@ -27,14 +27,14 @@ summary { cursor: pointer; }
 img { display: block; max-width: 100%; }
 [hidden] { display: none !important; }
 
-.container { width: calc(100% - 48px); max-width: 832px; margin-inline: auto; }
+.container { width: calc(100% - 48px); max-width: 960px; margin-inline: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip-link { position: fixed; top: -100px; left: 20px; z-index: 20; padding: 8px 16px; background: var(--ink); color: #fff; }
 .skip-link:focus { top: 12px; }
 
 // About
 .about { padding-top: 80px; }
-.profile-body { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 40px; align-items: start; }
+.profile-body { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 44px; align-items: start; }
 .portrait img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 h1 { font-size: 27px; line-height: 1.3; margin-bottom: 12px; }
 .about-content p + p { margin-top: 10px; }
@@ -69,10 +69,10 @@ h2 { font-size: 21px; line-height: 1.4; }
 .publication-filters button:hover { color: var(--link); }
 .publication-filters button[aria-pressed="true"] { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 .pub-legend { color: var(--muted); font-size: 12.5px; margin: -8px 0 18px; }
-.publication { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 22px; align-items: start; margin-bottom: 30px; scroll-margin-top: 24px; }
+.publication { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: start; margin-bottom: 30px; scroll-margin-top: 24px; }
 .publication:last-child { margin-bottom: 0; }
 .publication-visual { border-radius: 4px; overflow: hidden; }
-.publication-visual img { width: 100%; height: auto; }
+.publication-visual img { width: 100%; height: auto; max-height: 200px; object-fit: contain; }
 .publication h3 { font-size: 16.5px; line-height: 1.4; margin-bottom: 5px; }
 .publication h3 a { color: var(--ink); }
 .publication h3 a:hover { color: var(--link); text-decoration: none; }
@@ -114,8 +114,8 @@ dialog pre { background: #f5f5f5; border-radius: 4px; padding: 16px; margin: 14p
 .copy-button:hover { border-color: var(--link); color: var(--link); }
 
 @media (max-width: 720px) {
-  .profile-body { grid-template-columns: 170px minmax(0, 1fr); gap: 26px; }
-  .publication { grid-template-columns: 180px minmax(0, 1fr); gap: 20px; }
+  .profile-body { grid-template-columns: 180px minmax(0, 1fr); gap: 28px; }
+  .publication { grid-template-columns: 220px minmax(0, 1fr); gap: 22px; }
 }
 @media (max-width: 600px) {
   .container { width: calc(100% - 40px); }

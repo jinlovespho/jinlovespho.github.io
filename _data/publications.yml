@@ -1,6 +1,8 @@
 # One entry per paper, newest first.
 #   id        anchor + BibTeX key prefix (lowercase, no spaces); news items link to it
 #   short     short name used in alt text
+#   venue     shown as-is under the authors, e.g. "CVPR 2025" or "NeurIPS 2026 (under review)"
+#   year      used for the year filter and BibTeX
 #   image     teaser image under tn/
 #   authors   wrap your own name in <strong>; mark equal contribution with *
 #   booktitle set for accepted papers -> @inproceedings; leave blank -> @misc (arXiv)
@@ -12,7 +14,7 @@
   title: "GARD: Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction"
   image: gard.jpg
   authors: "<strong>Jin Hyeon Kim</strong>*, Jaeeun Lee*, Claire Kim, Kyoungjin Oh, Paul Hyunbin Cho, Jaewon Min, Yeji Choi, Jihye Park, Hyunhee Park, Minkyu Park, Seungryong Kim"
-  venue: "Under review at NeurIPS"
+  venue: "NeurIPS 2026 (under review)"
   year: 2026
   booktitle:
   award:
@@ -25,7 +27,7 @@
   title: "Text-Aware Image Restoration with Diffusion Models"
   image: tair.jpg
   authors: "Jaewon Min*, <strong>Jin Hyeon Kim</strong>*, Paul Hyunbin Cho, Jaeeun Lee, Jihye Park, Minkyu Park, Sangpil Kim, Hyunhee Park, Seungryong Kim"
-  venue: "ICLR"
+  venue: "ICLR 2026"
   year: 2026
   booktitle: "International Conference on Learning Representations (ICLR)"
   award:
@@ -38,7 +40,7 @@
   title: "UniT: Unified Diffusion Transformer for High-Fidelity Text-Aware Image Restoration"
   image: unit.jpg
   authors: "<strong>Jin Hyeon Kim</strong>, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jaeeun Lee, Jihye Park, Yeji Choi, Seungryong Kim"
-  venue: "Under review at AAAI"
+  venue: "AAAI (under review)"
   year: 2025
   booktitle:
   award:
@@ -51,7 +53,7 @@
   title: "First Attentions Last: Better Exploiting First Attentions for Efficient Parallel Training"
   image: fal.jpg
   authors: "Gyudong Kim, Hyukju Na, <strong>Jin Hyeon Kim</strong>, Hyunsung Jang, Jaemin Park, Jaegi Hwang, Namkoo Ha, Seungryong Kim, Young Geun Kim"
-  venue: "NeurIPS"
+  venue: "NeurIPS 2025"
   year: 2025
   booktitle: "Advances in Neural Information Processing Systems (NeurIPS)"
   award:
@@ -64,7 +66,7 @@
   title: "Cross-View Completion Models are Zero-shot Correspondence Estimators"
   image: zeroco.jpg
   authors: "Honggyu An*, <strong>Jin Hyeon Kim</strong>*, Seonghoon Park, Jaewoo Jung, Jisang Han, Sunghwan Hong, Seungryong Kim"
-  venue: "CVPR"
+  venue: "CVPR 2025"
   year: 2025
   booktitle: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
   award: "Highlight"
@@ -77,7 +79,7 @@
   title: "Domain Generalization using Large Pretrained Models with Mixture-of-Adapters"
   image: moa.jpg
   authors: "Gyuseong Lee, Wooseok Jang, <strong>Jin Hyeon Kim</strong>, Jaewoo Jung, Seungryong Kim"
-  venue: "WACV"
+  venue: "WACV 2025"
   year: 2025
   booktitle: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
   award:

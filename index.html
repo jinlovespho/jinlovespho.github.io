@@ -9,17 +9,15 @@ layout: default
       <img src="{{ site.baseurl }}/{{ site.avatar }}" width="400" height="400" alt="Portrait of {{ site.name }}" fetchpriority="high">
     </figure>
     <div class="about-content">
-      <h1 id="about-title">Hi! I am {{ site.name }}</h1>
+      <h1 id="about-title">{{ site.name }}</h1>
       <p class="intro">
-        I am a Ph.D. student at <a href="https://gsai.kaist.ac.kr/" {{ ext }}>KAIST AI</a>,
-        advised by <a href="https://cvlab.kaist.ac.kr/members/faculty" {{ ext }}>Prof. Seungryong Kim</a>
-        in <a href="https://cvlab.kaist.ac.kr/" {{ ext }}>CVLAB</a>.
+        Ph.D. student at <a href="https://gsai.kaist.ac.kr/" {{ ext }}>KAIST AI</a>, advised by
+        <a href="https://cvlab.kaist.ac.kr/members/faculty" {{ ext }}>Prof. Seungryong Kim</a>
+        (<a href="https://cvlab.kaist.ac.kr/" {{ ext }}>CVLAB</a>).
       </p>
       <p>
-        My research lies at the intersection of computer vision and robotics, with a focus on building
-        robust and generalizable visual intelligence for real-world environments. My previous work spans
-        visual correspondence, image restoration, and multi-view 3D understanding, and I am now extending
-        these directions to embodied robot foundation models.
+        I build robust visual intelligence for the real world. My work spans visual correspondence,
+        image restoration, and multi-view 3D, and now extends to robot foundation models.
       </p>
       <div class="social-links" aria-label="Contact and profiles">
         <a class="social-link" href="mailto:{{ site.email }}" title="{{ site.email }}">
@@ -89,7 +87,7 @@ layout: default
         <h3 id="title-{{ pub.id }}"><a href="{{ main_link }}" {{ ext }}>{{ pub.title }}</a></h3>
         <p class="authors">{{ pub.authors }}</p>
         <p class="venue">
-          {{ pub.venue }}, {{ pub.year }}
+          {{ pub.venue }}
           {%- if pub.award %} <span class="award">{{ pub.award }}</span>{% endif %}
         </p>
         <div class="paper-links">
@@ -125,9 +123,8 @@ layout: default
     <li class="entry">
       {%- if e.logo %}<img class="entry-logo" src="{{ site.baseurl }}/{{ e.logo }}" alt="" width="44" height="44" loading="lazy">{% endif %}
       <div class="entry-details">
-        <h3>{{ e.degree }} · {{ e.school }}</h3>
-        <p>{{ e.department }}</p>
-        {%- if e.advisor %}<p class="advisor">Advised by {{ e.advisor }}</p>{% endif %}
+        <h3>{{ e.degree }}, {{ e.school }}</h3>
+        <p>{{ e.detail }}</p>
       </div>
       {%- if e.dates %}<span class="entry-dates">{{ e.dates }}</span>{% endif %}
     </li>
@@ -136,7 +133,7 @@ layout: default
 </section>
 
 <section id="projects" class="section" aria-labelledby="projects-title">
-  <div class="section-heading"><h2 id="projects-title">Collaborative Projects</h2></div>
+  <div class="section-heading"><h2 id="projects-title">Industry Projects</h2></div>
   <ul class="entry-list">
     {%- for p in site.data.projects %}
     <li class="entry">

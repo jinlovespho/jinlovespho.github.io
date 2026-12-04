@@ -2,19 +2,19 @@
 # `paper` is a publication id from publications.yml; the item links to that paper.
 - date: 2026
   paper: gard
-  text: "<strong>GARD</strong> is now available on <strong>arXiv</strong>."
+  text: "<strong>GARD</strong> released on arXiv."
 - date: 2026
   paper: tair
-  text: "<strong>TAIR</strong> has been accepted to <strong>ICLR 2026</strong>."
+  text: "<strong>TAIR</strong> accepted to <strong>ICLR 2026</strong>."
 - date: 2025
   paper: unit
-  text: "<strong>UniT</strong> is now available on <strong>arXiv</strong>."
+  text: "<strong>UniT</strong> released on arXiv."
 - date: 2025
   paper: fal
-  text: "<strong>FAL</strong> has been accepted to <strong>NeurIPS 2025</strong>."
+  text: "<strong>FAL</strong> accepted to <strong>NeurIPS 2025</strong>."
 - date: 2025
   paper: zeroco
-  text: "<strong>ZeroCo</strong> has been accepted to <strong>CVPR 2025</strong> as a <strong>Highlight</strong>."
+  text: "<strong>ZeroCo</strong> accepted to <strong>CVPR 2025</strong> (Highlight)."
 - date: 2025
   paper: moa
-  text: "<strong>MoA</strong> has been accepted to <strong>WACV 2025</strong>."
+  text: "<strong>MoA</strong> accepted to <strong>WACV 2025</strong>."

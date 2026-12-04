@@ -1,24 +1,24 @@
-# Collaborative / industry projects, newest first.
-- title: "Physical AI Robot Foundation Model Flagship Model"
+# Industry projects, newest first. `logo` (optional) works as in education.yml.
+- title: "Physical AI robot foundation model"
   partner: "MaumAI"
   dates: "Jul 2026 — present"
 
-- title: "Multi-view Image Restoration"
+- title: "Multi-view image restoration"
   partner: "Samsung Electronics"
   dates: "Jan 2026 — present"
 
-- title: "Text-Aware Image Restoration"
+- title: "Text-aware image restoration"
   partner: "Samsung Electronics"
   dates: "Jan 2025 — Oct 2025"
 
-- title: "Deepfake Detection Systems and OCR-based Text Extraction"
+- title: "Deepfake detection and OCR text extraction"
   partner: "PlantyNet"
   dates: "Nov 2024 — May 2025"
 
-- title: "Research and Development of Deep Learning based on Efficient Heterogeneous Computing"
+- title: "Efficient deep learning on heterogeneous hardware"
   partner: "LIG Nex1"
   dates: "Mar 2023 — Sep 2024"
 
-- title: "Development of Multi-Modal Adaptive Deep Learning Models"
+- title: "Multi-modal adaptive deep learning models"
   partner: "Samsung Electro-Mechanics"
   dates: "Jul 2022 — Apr 2023"
