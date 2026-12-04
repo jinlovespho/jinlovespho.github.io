@@ -16,14 +16,14 @@ bio: |-
 url: "https://jinlovespho.github.io"
 baseurl: ""
 
-news_font_size: 17
+news_font_size: 16
 # Text sizes in px (the editor's "Text sizes" panel). News size is news_font_size above.
 font_sizes:
   name: 24
   role: 14.5
   sidebar_links: 14.5
-  headings: 22
-  about_heading: 22
+  headings: 24
+  about_heading: 29
   body: 16
   paper_title: 16.5
   authors: 14
@@ -34,7 +34,7 @@ font_sizes:
   dates: 13.5
   footer: 12
 section_titles:
-  about: Welcome to my bio page! Feel free to reach out
+  about: "Welcome to my homepage! 👋 🍜"
   news: News
   publications: Publications
   education: Education
