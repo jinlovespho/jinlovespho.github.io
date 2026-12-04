@@ -71,8 +71,9 @@ h2 { font-size: 21px; line-height: 1.4; }
 .pub-legend { color: var(--muted); font-size: 12.5px; margin: -8px 0 18px; }
 .publication { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: start; margin-bottom: 30px; scroll-margin-top: 24px; }
 .publication:last-child { margin-bottom: 0; }
-.publication-visual { border-radius: 4px; overflow: hidden; }
-.publication-visual img { width: 100%; height: auto; max-height: 200px; object-fit: contain; }
+// Every teaser sits in the same 16:10 box; the figure is scaled to fit, never cropped.
+.publication-visual { aspect-ratio: 16 / 10; padding: 8px; background: #f4f5f7; border-radius: 6px; overflow: hidden; }
+.publication-visual img { width: 100%; height: 100%; object-fit: contain; }
 .publication h3 { font-size: 16.5px; line-height: 1.4; margin-bottom: 5px; }
 .publication h3 a { color: var(--ink); }
 .publication h3 a:hover { color: var(--link); text-decoration: none; }
