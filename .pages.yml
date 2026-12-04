@@ -44,6 +44,10 @@ content:
         description: A square photo works best.
         options:
           media: images
+      - name: news_font_size
+        label: News text size (px)
+        type: number
+        description: Size of the News lines. 16 is the default; 14 is compact, 18 is large.
       - name: email
         label: Email
         type: string
