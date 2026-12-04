@@ -22,6 +22,29 @@
   code: https://github.com/cvlab-kaist/TAIR
   website: https://cvlab-kaist.github.io/TAIR/
 
+- id: daflow
+  short: DA-Flow
+  title: "DA-Flow: Degradation-Aware Optical Flow Estimation with Image Restoration Diffusion Features"
+  image: /tn/daflow.jpg
+  image_position: left
+  authors: "Jaewon Min, Jaeeun Lee, Yeji Choi, Paul Hyunbin Cho, Jin Hyeon Kim, Tae-Young Lee, Jongsik Ahn, Hwayeong Lee, Seonghyun Park, Seungryong Kim"
+  venue: "arXiv 2026"
+  year: 2026
+  arxiv: https://arxiv.org/abs/2603.23499
+  code: https://github.com/cvlab-kaist/DA-Flow
+  website: https://cvlab-kaist.github.io/DA-Flow/
+
+- id: geoface
+  short: GeoFace
+  title: "GeoFace: Consistent Multi-View Face Generation with Geometry-Constrained Diffusion"
+  image: /tn/geoface.jpg
+  image_position: left
+  authors: "Yeji Choi, Jinhyeok Choi, Jaewon Min, Minkyung Kwon, Jin Hyeon Kim, Seungryong Kim"
+  venue: "Preprint 2026"
+  year: 2026
+  code: https://github.com/cvlab-kaist/GeoFace
+  website: https://cvlab-kaist.github.io/GeoFace/
+
 - id: unit
   short: UniT
   title: "UniT: Unified Diffusion Transformer for High-Fidelity Text-Aware Image Restoration"
