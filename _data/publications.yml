@@ -3,7 +3,8 @@
 #   short     short name used in alt text
 #   venue     shown as-is under the authors, e.g. "CVPR 2025" or "NeurIPS 2026 (under review)"
 #   year      used for the year filter and BibTeX
-#   image     teaser image under tn/
+#   image     teaser image under tn/ (shown cropped to a 16:10 frame)
+#   image_position  optional: which part of the image stays in view, e.g. left, top, center, "30% 50%"
 #   authors   wrap your own name in <strong>; mark equal contribution with *
 #   booktitle set for accepted papers -> @inproceedings; leave blank -> @misc (arXiv)
 #   award     optional badge after the venue (e.g. Highlight, Oral)

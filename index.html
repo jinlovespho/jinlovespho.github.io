@@ -80,7 +80,7 @@ layout: default
     {%- assign bib_authors = pub.authors | strip_html | remove: "*" | split: ", " | join: " and " %}
     <article class="publication" id="{{ pub.id }}" data-year="{{ pub.year }}" aria-labelledby="title-{{ pub.id }}">
       <div class="publication-visual">
-        <img src="{{ site.baseurl }}/tn/{{ pub.image }}" alt="{{ pub.short }} teaser figure" loading="lazy">
+        <img src="{{ site.baseurl }}/tn/{{ pub.image }}" alt="{{ pub.short }} teaser figure" loading="lazy"{% if pub.image_position %} style="object-position: {{ pub.image_position }}"{% endif %}>
       </div>
       <div class="publication-content">
         <h3 id="title-{{ pub.id }}"><a href="{{ main_link }}" {{ ext }}>{{ pub.title }}</a></h3>
