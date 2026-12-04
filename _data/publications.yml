@@ -50,7 +50,7 @@
   title: "UniT: Unified Diffusion Transformer for High-Fidelity Text-Aware Image Restoration"
   image: /tn/unit.jpg
   authors: "Jin Hyeon Kim, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jaeeun Lee, Jihye Park, Yeji Choi, Seungryong Kim"
-  venue: "arXiv 2026"
+  venue: "arXiv 2025"
   year: 2025
   arxiv: https://arxiv.org/abs/2512.08922
   code: https://github.com/cvlab-kaist/UniT
