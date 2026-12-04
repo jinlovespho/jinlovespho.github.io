@@ -71,7 +71,6 @@ layout: default
     </div>
   </div>
   <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
-  <p class="pub-legend">* equal contribution</p>
 
   <div class="publication-list">
     {%- for pub in site.data.publications %}
@@ -91,11 +90,19 @@ layout: default
           {%- if pub.award %} <span class="award">{{ pub.award }}</span>{% endif %}
         </p>
         <div class="paper-links">
-          {%- if pub.website %}<a href="{{ pub.website }}" {{ ext }}>Project</a>{% endif %}
-          {%- if pub.arxiv %}<a href="{{ pdf }}" {{ ext }}>Paper</a>{% endif %}
-          {%- if pub.code %}<a href="{{ pub.code }}" {{ ext }}>Code</a>{% endif %}
-          {%- if pub.arxiv %}<a href="{{ pub.arxiv }}" {{ ext }}>arXiv</a>{% endif %}
-          <button class="citation-button" data-citation="{{ pub.id }}" hidden>BibTeX</button>
+          {%- if pub.website %}
+          <a class="pill" href="{{ pub.website }}" {{ ext }}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Project Page</a>
+          {%- endif %}
+          {%- if pub.arxiv %}
+          <a class="pill" href="{{ pdf }}" {{ ext }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Paper</a>
+          {%- endif %}
+          {%- if pub.code %}
+          <a class="pill" href="{{ pub.code }}" {{ ext }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6m12 5v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 6a4.3 4.3 0 0 0-.1-3.5S17.3 2.2 15 3.8a12.1 12.1 0 0 0-6 0C6.7 2.2 5.7 2.5 5.7 2.5A4.3 4.3 0 0 0 5.6 6a4.7 4.7 0 0 0-1.3 3.7c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18v3.4"/></svg>Code</a>
+          {%- endif %}
+          {%- if pub.arxiv %}
+          <a class="pill" href="{{ pub.arxiv }}" {{ ext }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2V5ZM22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7V5Z"/></svg>arXiv</a>
+          {%- endif %}
+          <button class="pill citation-button" data-citation="{{ pub.id }}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2"/></svg>BibTeX</button>
         </div>
         <template id="citation-{{ pub.id }}">@{% if pub.booktitle %}inproceedings{% else %}misc{% endif %}{ {{- pub.id }}{{ pub.year }},
   title = { {{- pub.title -}} },

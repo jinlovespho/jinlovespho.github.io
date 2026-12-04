@@ -68,7 +68,6 @@ h2 { font-size: 21px; line-height: 1.4; }
 .publication-filters button { border: 0; padding: 4px 9px; min-height: 30px; background: transparent; color: var(--muted); font-size: 13px; }
 .publication-filters button:hover { color: var(--link); }
 .publication-filters button[aria-pressed="true"] { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
-.pub-legend { color: var(--muted); font-size: 12.5px; margin: -8px 0 18px; }
 .publication { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: start; margin-bottom: 30px; scroll-margin-top: 24px; }
 .publication:last-child { margin-bottom: 0; }
 // Every teaser sits in the same 16:10 box; the figure is scaled to fit, never cropped.
@@ -81,10 +80,10 @@ h2 { font-size: 21px; line-height: 1.4; }
 .authors strong { font-weight: 600; color: var(--ink); }
 .venue { color: var(--muted); font-size: 14px; font-style: italic; margin-top: 4px; }
 .award { font-style: normal; font-weight: 600; color: #c0392b; margin-left: 4px; }
-.paper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 6px; }
-.paper-links a, .paper-links button { color: var(--link); font-size: 13px; line-height: 1.5; min-height: 26px; display: inline-flex; align-items: center; padding: 2px 0; }
-.paper-links button { border: 0; background: transparent; }
-.paper-links button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.paper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border: 1px solid #dbe3ef; border-radius: 999px; background: #f3f7fd; color: #1d4f91; font-size: 13px; font-weight: 500; line-height: 1; white-space: nowrap; transition: background .15s, color .15s, border-color .15s; }
+.pill svg { width: 14px; height: 14px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pill:hover, .pill:focus-visible { background: var(--link); border-color: var(--link); color: #fff; text-decoration: none; }
 .publication:target { animation: paper-highlight 1.8s ease-out; }
 @keyframes paper-highlight { from { background: #edf3fc; } to { background: transparent; } }
 
@@ -130,8 +129,7 @@ dialog pre { background: #f5f5f5; border-radius: 4px; padding: 16px; margin: 14p
   .earlier-news summary { margin-left: 64px; }
   .publication-heading { flex-wrap: wrap; gap: 8px; }
   .publication { grid-template-columns: 1fr; gap: 12px; }
-  .paper-links { gap: 4px 20px; }
-  .paper-links a, .paper-links button { min-height: 32px; }
+  .pill { height: 32px; }
   .entry { flex-wrap: wrap; }
   .entry-dates { width: 100%; padding: 0 0 0 58px; }
   .entry:not(:has(.entry-logo)) .entry-dates { padding-left: 0; }
