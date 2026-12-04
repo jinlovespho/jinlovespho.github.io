@@ -2,6 +2,8 @@
 name: Jin Hyeon Kim
 title: Jin Hyeon Kim
 affiliation: KAIST AI
+tagline: Ph.D. Student @ CVLAB, KAIST AI
+location:
 description: >-
   Ph.D. student at the Kim Jaechul Graduate School of AI, KAIST, working on
   computer vision and robotics.
@@ -14,7 +16,7 @@ bio: |-
 url: "https://jinlovespho.github.io"
 baseurl: ""
 
-news_font_size: 16
+news_font_size: 17
 email: msjchr@kaist.ac.kr
 github: jinlovespho
 linkedin: jinlovespho

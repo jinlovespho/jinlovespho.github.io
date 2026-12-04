@@ -34,6 +34,14 @@ content:
       - name: affiliation
         label: Affiliation (browser tab)
         type: string
+      - name: tagline
+        label: Role line (sidebar)
+        type: string
+        description: Shown under your name in the left sidebar, e.g. Ph.D. Student @ CVLAB, KAIST AI
+      - name: location
+        label: Location (sidebar)
+        type: string
+        description: Optional, e.g. Seoul, Republic of Korea. Leave blank to hide.
       - name: bio
         label: Bio
         type: rich-text

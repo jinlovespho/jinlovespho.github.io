@@ -1,6 +1,6 @@
 # jinlovespho.github.io
 
-Personal academic website. Single-page layout modeled on [kjae0.github.io](https://kjae0.github.io/),
+Personal academic website. Single-page layout modeled on [kjae0.github.io](https://kjae0.github.io/) with a left profile sidebar like [onground-korea.github.io](https://onground-korea.github.io/),
 set in Google Sans Flex (the face used on [COOK-E](https://worv-ai.github.io/COOK-E/)).
 
 Built natively by GitHub Pages from `main`; there is no Actions workflow.
