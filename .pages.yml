@@ -56,6 +56,15 @@ content:
         label: News text size (px)
         type: number
         description: Size of the News lines. 16 is the default; 14 is compact, 18 is large.
+      - name: section_titles
+        label: Section headings
+        type: object
+        fields:
+          - { name: about, label: About, type: string }
+          - { name: news, label: News, type: string }
+          - { name: publications, label: Publications, type: string }
+          - { name: education, label: Education, type: string }
+          - { name: projects, label: Industry projects, type: string }
       - name: email
         label: Email
         type: string

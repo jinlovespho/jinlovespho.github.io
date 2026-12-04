@@ -20,7 +20,7 @@ layout: default
 
 <div class="main-col">
 <section id="about" class="section about" aria-labelledby="about-title">
-  <div class="section-heading"><h2 id="about-title">About</h2></div>
+  <div class="section-heading"><h2 id="about-title">{{ site.section_titles.about | default: "About" }}</h2></div>
   <div class="bio">{{ site.bio | markdownify }}</div>
   <div class="social-links" aria-label="Contact and profiles">
     <a class="social-link" href="mailto:{{ site.email }}" title="{{ site.email }}">
@@ -41,7 +41,7 @@ layout: default
 </section>
 
 <section id="news" class="section" aria-labelledby="news-title">
-  <div class="section-heading"><h2 id="news-title">News</h2></div>
+  <div class="section-heading"><h2 id="news-title">{{ site.section_titles.news | default: "News" }}</h2></div>
   <ul class="news-list">
     {%- for item in site.data.news %}
     <li><time>{{ item.date }}</time>{% assign t = item.text | markdownify | remove: "<p>" | remove: "</p>" | strip %}{% if item.paper %}<a href="#{{ item.paper }}">{{ t }}</a>{% else %}<span>{{ t }}</span>{% endif %}</li>
@@ -53,7 +53,7 @@ layout: default
 {%- capture me %}<strong>{{ site.name }}</strong>{% endcapture %}
 <section id="publications" class="section" aria-labelledby="publications-title">
   <div class="section-heading publication-heading">
-    <h2 id="publications-title">Publications</h2>
+    <h2 id="publications-title">{{ site.section_titles.publications | default: "Publications" }}</h2>
     <div class="publication-filters" role="group" aria-label="Filter publications by year" hidden>
       <button type="button" data-filter="all" aria-pressed="true">All</button>
       {%- for y in years %}
@@ -118,7 +118,7 @@ layout: default
 </section>
 
 <section id="education" class="section" aria-labelledby="education-title">
-  <div class="section-heading"><h2 id="education-title">Education</h2></div>
+  <div class="section-heading"><h2 id="education-title">{{ site.section_titles.education | default: "Education" }}</h2></div>
   <ul class="entry-list">
     {%- for e in site.data.education %}
     <li class="entry">
@@ -134,7 +134,7 @@ layout: default
 </section>
 
 <section id="projects" class="section" aria-labelledby="projects-title">
-  <div class="section-heading"><h2 id="projects-title">Industry Projects</h2></div>
+  <div class="section-heading"><h2 id="projects-title">{{ site.section_titles.projects | default: "Industry Projects" }}</h2></div>
   <ul class="entry-list">
     {%- for p in site.data.projects %}
     <li class="entry">
