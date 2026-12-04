@@ -7,20 +7,30 @@ Built natively by GitHub Pages from `main`; there is no Actions workflow.
 
 ## Editing
 
+**Easiest: [Pages CMS](https://app.pagescms.org).** Sign in with GitHub, open this repo, and edit
+Profile, News, Publications, Education and Industry projects in forms (with image upload).
+Each save commits to `main` and the site republishes in a minute or two. The forms are defined in
+`.pages.yml`.
+
+Or edit the files directly:
+
 | What | Where |
 |---|---|
-| Name, links, avatar, Scholar id, CV path | `_config.yml` |
-| Bio paragraphs and section headings | `index.html` |
-| News (first 5 shown, rest collapsed) | `_data/news.yml` |
-| Publications (BibTeX is generated from these fields) | `_data/publications.yml` |
+| Name, bio (Markdown), photo, links | `_config.yml` |
+| News (first 5 shown; `**bold**` works) | `_data/news.yml` |
+| Publications (status, venue, links; BibTeX is generated) | `_data/publications.yml` |
 | Education | `_data/education.yml` |
-| Collaborative projects | `_data/projects.yml` |
+| Industry projects | `_data/projects.yml` |
+| Layout | `index.html`, `_layouts/default.html` |
 | Colors and type | `style.scss` |
 | Year filter, BibTeX dialog | `assets/main.js` |
 
-Adding a paper means appending a block to `_data/publications.yml` and dropping its
-teaser image in `tn/`. Blank fields (`arxiv:`, `code:`, `website:`, `award:`) simply don't render.
-Education and project entries take an optional `logo:` (44×44, e.g. `images/logos/kaist.png`).
+Your name is bolded in author lists automatically. Paper `status` is `published`,
+`under-review` (adds "(under review)" after the venue) or `preprint`. Figures live in `tn/`,
+photos and logos in `images/`; data files reference them as `/tn/x.jpg` and `/images/x.jpg`.
+
+GitHub Pages builds with an old Sass compiler: avoid modern CSS syntax such as `rgb(0 0 0 / 35%)`
+or `min()` in `style.scss` (the build fails even though a local build works).
 
 ## Local preview
 

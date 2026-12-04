@@ -1,24 +1,18 @@
-# Industry projects, newest first. `logo` (optional) works as in education.yml.
-- title: "Physical AI robot foundation model"
-  partner: "MaumAI"
-  dates: "Jul 2026 — present"
-
-- title: "Multi-view image restoration"
-  partner: "Samsung Electronics"
-  dates: "Jan 2026 — present"
-
-- title: "Text-aware image restoration"
-  partner: "Samsung Electronics"
-  dates: "Jan 2025 — Oct 2025"
-
-- title: "Deepfake detection and OCR text extraction"
-  partner: "PlantyNet"
-  dates: "Nov 2024 — May 2025"
-
-- title: "Efficient deep learning on heterogeneous hardware"
-  partner: "LIG Nex1"
-  dates: "Mar 2023 — Sep 2024"
-
-- title: "Multi-modal adaptive deep learning models"
-  partner: "Samsung Electro-Mechanics"
-  dates: "Jul 2022 — Apr 2023"
+- partner: MaumAI
+  title: Physical AI robot foundation model
+  dates: Jul 2026 — present
+- partner: Samsung Electronics
+  title: Multi-view image restoration
+  dates: Jan 2026 — present
+- partner: Samsung Electronics
+  title: Text-aware image restoration
+  dates: Jan 2025 — Oct 2025
+- partner: PlantyNet
+  title: Deepfake detection and OCR text extraction
+  dates: Nov 2024 — May 2025
+- partner: LIG Nex1
+  title: Efficient deep learning on heterogeneous hardware
+  dates: Mar 2023 — Sep 2024
+- partner: Samsung Electro-Mechanics
+  title: Multi-modal adaptive deep learning models
+  dates: Jul 2022 — Apr 2023

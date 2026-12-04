@@ -1,20 +1,18 @@
-# Newest first. The first 5 show; the rest go under "View earlier updates".
-# `paper` is a publication id from publications.yml; the item links to that paper.
-- date: 2026
+- date: "2026"
+  text: "**GARD** released on arXiv."
   paper: gard
-  text: "<strong>GARD</strong> released on arXiv."
-- date: 2026
+- date: "2026"
+  text: "**TAIR** accepted to **ICLR 2026**."
   paper: tair
-  text: "<strong>TAIR</strong> accepted to <strong>ICLR 2026</strong>."
-- date: 2025
+- date: "2025"
+  text: "**UniT** released on arXiv."
   paper: unit
-  text: "<strong>UniT</strong> released on arXiv."
-- date: 2025
+- date: "2025"
+  text: "**FAL** accepted to **NeurIPS 2025**."
   paper: fal
-  text: "<strong>FAL</strong> accepted to <strong>NeurIPS 2025</strong>."
-- date: 2025
+- date: "2025"
+  text: "**ZeroCo** accepted to **CVPR 2025** (Highlight)."
   paper: zeroco
-  text: "<strong>ZeroCo</strong> accepted to <strong>CVPR 2025</strong> (Highlight)."
-- date: 2025
+- date: "2025"
+  text: "**MoA** accepted to **WACV 2025**."
   paper: moa
-  text: "<strong>MoA</strong> accepted to <strong>WACV 2025</strong>."

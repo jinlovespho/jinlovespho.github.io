@@ -6,25 +6,17 @@ layout: default
 <section id="about" class="about" aria-labelledby="about-title">
   <div class="profile-body">
     <figure class="portrait">
-      <img src="{{ site.baseurl }}/{{ site.avatar }}" width="400" height="400" alt="Portrait of {{ site.name }}" fetchpriority="high">
+      <img src="{{ site.avatar | relative_url }}" width="400" height="400" alt="Portrait of {{ site.name }}" fetchpriority="high">
     </figure>
     <div class="about-content">
       <h1 id="about-title">{{ site.name }}</h1>
-      <p class="intro">
-        Ph.D. student at <a href="https://gsai.kaist.ac.kr/" {{ ext }}>KAIST AI</a>, advised by
-        <a href="https://cvlab.kaist.ac.kr/members/faculty" {{ ext }}>Prof. Seungryong Kim</a>
-        (<a href="https://cvlab.kaist.ac.kr/" {{ ext }}>CVLAB</a>).
-      </p>
-      <p>
-        I build robust visual intelligence for the real world. My work spans visual correspondence,
-        image restoration, and multi-view 3D, and now extends to robot foundation models.
-      </p>
+      <div class="bio">{{ site.bio | markdownify }}</div>
       <div class="social-links" aria-label="Contact and profiles">
         <a class="social-link" href="mailto:{{ site.email }}" title="{{ site.email }}">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
         {%- if site.scholar %}
         <a class="social-link" href="https://scholar.google.com/citations?user={{ site.scholar }}" {{ ext }}>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-6 10 6-10 6L2 9Z"/><path d="M6 12v5c3 3 9 3 12 0v-5M22 9v7"/></svg>Scholar</a>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-6 10 6-10 6L2 9Z"/><path d="M6 12v5c3 3 9 3 12 0v-5M22 9v7"/></svg>Google Scholar</a>
         {%- endif %}
         <a class="social-link" href="https://github.com/{{ site.github }}" {{ ext }}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6m12 5v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 6a4.3 4.3 0 0 0-.1-3.5S17.3 2.2 15 3.8a12.1 12.1 0 0 0-6 0C6.7 2.2 5.7 2.5 5.7 2.5A4.3 4.3 0 0 0 5.6 6a4.7 4.7 0 0 0-1.3 3.7c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18v3.4"/></svg>GitHub</a>
@@ -44,7 +36,7 @@ layout: default
   <div class="section-heading"><h2 id="news-title">News</h2></div>
   <ul class="news-list">
     {%- for item in site.data.news limit: news_shown %}
-    <li><time>{{ item.date }}</time><a href="#{{ item.paper }}">{{ item.text }}</a></li>
+    <li><time>{{ item.date }}</time>{% assign t = item.text | markdownify | remove: "<p>" | remove: "</p>" | strip %}{% if item.paper %}<a href="#{{ item.paper }}">{{ t }}</a>{% else %}<span>{{ t }}</span>{% endif %}</li>
     {%- endfor %}
   </ul>
   {%- if site.data.news.size > news_shown %}
@@ -52,7 +44,7 @@ layout: default
     <summary>View earlier updates <span aria-hidden="true">+</span></summary>
     <ul class="news-list">
       {%- for item in site.data.news offset: news_shown %}
-      <li><time>{{ item.date }}</time><a href="#{{ item.paper }}">{{ item.text }}</a></li>
+      <li><time>{{ item.date }}</time>{% assign t = item.text | markdownify | remove: "<p>" | remove: "</p>" | strip %}{% if item.paper %}<a href="#{{ item.paper }}">{{ t }}</a>{% else %}<span>{{ t }}</span>{% endif %}</li>
       {%- endfor %}
     </ul>
   </details>
@@ -60,6 +52,7 @@ layout: default
 </section>
 
 {%- assign years = site.data.publications | map: "year" | uniq %}
+{%- capture me %}<strong>{{ site.name }}</strong>{% endcapture %}
 <section id="publications" class="section" aria-labelledby="publications-title">
   <div class="section-heading publication-heading">
     <h2 id="publications-title">Publications</h2>
@@ -80,13 +73,15 @@ layout: default
     {%- assign bib_authors = pub.authors | strip_html | remove: "*" | split: ", " | join: " and " %}
     <article class="publication" id="{{ pub.id }}" data-year="{{ pub.year }}" aria-labelledby="title-{{ pub.id }}">
       <div class="publication-visual">
-        <img src="{{ site.baseurl }}/tn/{{ pub.image }}" alt="{{ pub.short }} teaser figure" loading="lazy"{% if pub.image_position %} style="object-position: {{ pub.image_position }}"{% endif %}>
+        <img src="{{ pub.image | relative_url }}" alt="{{ pub.short }} teaser figure" loading="lazy"{% if pub.image_position %} style="object-position: {{ pub.image_position }}"{% endif %}>
       </div>
       <div class="publication-content">
         <h3 id="title-{{ pub.id }}"><a href="{{ main_link }}" {{ ext }}>{{ pub.title }}</a></h3>
-        <p class="authors">{{ pub.authors }}</p>
+        <p class="authors">{{ pub.authors | replace: site.name, me }}</p>
         <p class="venue">
-          {{ pub.venue }}
+          {%- if pub.status == "under-review" %}{{ pub.venue }} (under review)
+          {%- elsif pub.status == "preprint" %}{{ pub.venue | default: "arXiv preprint" }}
+          {%- else %}{{ pub.venue }}{% endif %}
           {%- if pub.award %} <span class="award">{{ pub.award }}</span>{% endif %}
         </p>
         <div class="paper-links">
@@ -104,11 +99,11 @@ layout: default
           {%- endif %}
           <button class="pill citation-button" data-citation="{{ pub.id }}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2"/></svg>BibTeX</button>
         </div>
-        <template id="citation-{{ pub.id }}">@{% if pub.booktitle %}inproceedings{% else %}misc{% endif %}{ {{- pub.id }}{{ pub.year }},
+        <template id="citation-{{ pub.id }}">@{% if pub.status == "published" %}inproceedings{% else %}misc{% endif %}{ {{- pub.id }}{{ pub.year }},
   title = { {{- pub.title -}} },
   author = { {{- bib_authors -}} },
-  {%- if pub.booktitle %}
-  booktitle = { {{- pub.booktitle -}} },
+  {%- if pub.status == "published" %}
+  booktitle = { {{- pub.booktitle | default: pub.venue -}} },
   {%- endif %}
   year = { {{- pub.year -}} },
   {%- if pub.arxiv %}
@@ -128,10 +123,10 @@ layout: default
   <ul class="entry-list">
     {%- for e in site.data.education %}
     <li class="entry">
-      {%- if e.logo %}<img class="entry-logo" src="{{ site.baseurl }}/{{ e.logo }}" alt="" width="44" height="44" loading="lazy">{% endif %}
+      {%- if e.logo %}<img class="entry-logo" src="{{ e.logo | relative_url }}" alt="" width="44" height="44" loading="lazy">{% endif %}
       <div class="entry-details">
         <h3>{{ e.degree }}, {{ e.school }}</h3>
-        <p>{{ e.detail }}</p>
+        {%- if e.detail %}<p>{{ e.detail | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
       </div>
       {%- if e.dates %}<span class="entry-dates">{{ e.dates }}</span>{% endif %}
     </li>
@@ -144,7 +139,7 @@ layout: default
   <ul class="entry-list">
     {%- for p in site.data.projects %}
     <li class="entry">
-      {%- if p.logo %}<img class="entry-logo" src="{{ site.baseurl }}/{{ p.logo }}" alt="" width="44" height="44" loading="lazy">{% endif %}
+      {%- if p.logo %}<img class="entry-logo" src="{{ p.logo | relative_url }}" alt="" width="44" height="44" loading="lazy">{% endif %}
       <div class="entry-details">
         <h3>{{ p.partner }}</h3>
         <p>{{ p.title }}</p>
