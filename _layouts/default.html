@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&display=swap">
     <link rel="stylesheet" href="{{ site.baseurl }}/style.css">
-    <style>:root { --news-size: {{ site.news_font_size | default: 16 }}px; }</style>
+    <style>:root { --news-size: {{ site.news_font_size | default: 16 }}px;{% for f in site.font_sizes %} --fs-{{ f[0] | replace: "_", "-" }}: {{ f[1] }}px;{% endfor %} }</style>
     <script src="{{ site.baseurl }}/assets/main.js" defer></script>
   </head>
   <body id="top">

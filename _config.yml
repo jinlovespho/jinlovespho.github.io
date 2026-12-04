@@ -17,6 +17,21 @@ url: "https://jinlovespho.github.io"
 baseurl: ""
 
 news_font_size: 17
+# Text sizes in px (the editor's "Text sizes" panel). News size is news_font_size above.
+font_sizes:
+  name: 24
+  role: 14.5
+  sidebar_links: 14.5
+  headings: 21
+  body: 16
+  paper_title: 16.5
+  authors: 14
+  venue: 13.5
+  buttons: 13
+  entry_title: 16
+  entry_detail: 14
+  dates: 13.5
+  footer: 12
 section_titles:
   about: About
   news: News
