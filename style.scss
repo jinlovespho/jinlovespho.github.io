@@ -27,7 +27,7 @@ summary { cursor: pointer; }
 img { display: block; max-width: 100%; }
 [hidden] { display: none !important; }
 
-.container { width: min(100% - 48px, 832px); margin-inline: auto; }
+.container { width: calc(100% - 48px); max-width: 832px; margin-inline: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip-link { position: fixed; top: -100px; left: 20px; z-index: 20; padding: 8px 16px; background: var(--ink); color: #fff; }
 .skip-link:focus { top: 12px; }
@@ -100,8 +100,8 @@ h2 { font-size: 21px; line-height: 1.4; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; border-top: 1px solid var(--line); margin-top: 48px; padding: 18px 0 40px; font-size: 12px; color: var(--muted); }
 
 // Citation dialog
-dialog { width: min(620px, calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 26px; border: 1px solid #ddd; border-radius: 8px; background: #fff; color: var(--ink); }
-dialog::backdrop { background: rgb(0 0 0 / 35%); }
+dialog { width: calc(100% - 32px); max-width: 620px; max-height: calc(100dvh - 48px); padding: 26px; border: 1px solid #ddd; border-radius: 8px; background: #fff; color: var(--ink); }
+dialog::backdrop { background: rgba(0, 0, 0, 0.35); }
 body:has(dialog[open]) { overflow: hidden; }
 .dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
 .icon-button { display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 4px; background: transparent; font-size: 26px; }
