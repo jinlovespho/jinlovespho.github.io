@@ -80,8 +80,8 @@ layout: default
         <h3 id="title-{{ pub.id }}"><a href="{{ main_link }}" {{ ext }}>{{ pub.title }}</a></h3>
         <p class="authors">{{ pub.authors | replace: site.name, me }}</p>
         <p class="venue">
-          {{ pub.venue }}
-          {%- if pub.award %} <span class="award">{{ pub.award }}</span>{% endif %}
+          <span class="venue-tag{% unless published %} venue-tag--pending{% endunless %}">{{ pub.venue }}</span>
+          {%- if pub.award %}<span class="venue-tag award">{{ pub.award | remove: "(" | remove: ")" }}</span>{% endif %}
         </p>
         <div class="paper-links">
           {%- if pub.website %}
