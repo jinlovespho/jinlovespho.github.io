@@ -1,101 +1,152 @@
 ---
 layout: default
 ---
+{%- assign ext = 'target="_blank" rel="noopener noreferrer"' -%}
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-  <tr style="padding:0px">
-    <td style="padding:2.5%;width:60%;vertical-align:middle">
-      <h1>{{ site.name }}</h1>
-      <p>
-        I am a Ph.D. student at the <a href="https://gsai.kaist.ac.kr/">Kim Jaechul Graduate School of AI</a> at
-        <a href="https://www.kaist.ac.kr/">KAIST</a>, where I work on computer vision and robotics.
-        My advisor is <a href="https://cvlab.kaist.ac.kr/members/faculty">Seungryong Kim</a>.
+<section id="about" class="about" aria-labelledby="about-title">
+  <div class="profile-body">
+    <figure class="portrait">
+      <img src="{{ site.baseurl }}/{{ site.avatar }}" width="400" height="400" alt="Portrait of {{ site.name }}" fetchpriority="high">
+    </figure>
+    <div class="about-content">
+      <h1 id="about-title">Hi! I am {{ site.name }}</h1>
+      <p class="intro">
+        I am a Ph.D. student at <a href="https://gsai.kaist.ac.kr/" {{ ext }}>KAIST AI</a>,
+        advised by <a href="https://cvlab.kaist.ac.kr/members/faculty" {{ ext }}>Prof. Seungryong Kim</a>
+        in <a href="https://cvlab.kaist.ac.kr/" {{ ext }}>CVLAB</a>.
       </p>
       <p>
-        My research interests lie at the intersection of computer vision and robotics, with a focus on building
+        My research lies at the intersection of computer vision and robotics, with a focus on building
         robust and generalizable visual intelligence for real-world environments. My previous work spans
-        visual correspondence, image restoration, and multi-view 3D understanding. I am now extending these
-        directions to embodied robot foundation models.
+        visual correspondence, image restoration, and multi-view 3D understanding, and I am now extending
+        these directions to embodied robot foundation models.
       </p>
-      <p>
-        I received an MS in Computer Science and Engineering from <a href="https://www.korea.edu/">Korea University</a>
-        in 2026, and a BS in Electrical Engineering from Korea University in 2023.
-      </p>
-      <p style="text-align:center">
-        <a href="mailto:{{ site.email }}">Email</a> &nbsp;/&nbsp;
-        <a href="https://github.com/{{ site.github }}">GitHub</a> &nbsp;/&nbsp;
-        {% if site.scholar %}<a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a> &nbsp;/&nbsp;{% endif %}
-        <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
-        {% if site.cv %}&nbsp;/&nbsp; <a href="{{ site.cv }}">CV</a>{% endif %}
-      </p>
-    </td>
-    <td style="padding:2.5%;width:40%;max-width:40%">
-      <img style="width:100%;max-width:100%" alt="profile photo" src="{{ site.baseurl }}/{{ site.avatar }}">
-    </td>
-  </tr>
-</table>
+      <div class="social-links" aria-label="Contact and profiles">
+        <a class="social-link" href="mailto:{{ site.email }}" title="{{ site.email }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        {%- if site.scholar %}
+        <a class="social-link" href="https://scholar.google.com/citations?user={{ site.scholar }}" {{ ext }}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-6 10 6-10 6L2 9Z"/><path d="M6 12v5c3 3 9 3 12 0v-5M22 9v7"/></svg>Scholar</a>
+        {%- endif %}
+        <a class="social-link" href="https://github.com/{{ site.github }}" {{ ext }}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6m12 5v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 6a4.3 4.3 0 0 0-.1-3.5S17.3 2.2 15 3.8a12.1 12.1 0 0 0-6 0C6.7 2.2 5.7 2.5 5.7 2.5A4.3 4.3 0 0 0 5.6 6a4.7 4.7 0 0 0-1.3 3.7c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18v3.4"/></svg>GitHub</a>
+        <a class="social-link" href="https://www.linkedin.com/in/{{ site.linkedin }}" {{ ext }}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m5 0v-7m0 3a2.5 2.5 0 0 1 5 0v4M7 7h.01"/></svg>LinkedIn</a>
+        {%- if site.cv %}
+        <a class="social-link" href="{{ site.cv }}" {{ ext }}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>CV</a>
+        {%- endif %}
+      </div>
+    </div>
+  </div>
+</section>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-  <tr>
-    <td style="padding:2.5%;width:100%;vertical-align:middle">
-      <h2>Research</h2>
-      <p>
-        I'm interested in computer vision, robotics, generative models, and 3D understanding.
-      </p>
-    </td>
-  </tr>
-</table>
+{%- assign news_shown = 5 %}
+<section id="news" class="section" aria-labelledby="news-title">
+  <div class="section-heading"><h2 id="news-title">News</h2></div>
+  <ul class="news-list">
+    {%- for item in site.data.news limit: news_shown %}
+    <li><time>{{ item.date }}</time><a href="#{{ item.paper }}">{{ item.text }}</a></li>
+    {%- endfor %}
+  </ul>
+  {%- if site.data.news.size > news_shown %}
+  <details class="earlier-news">
+    <summary>View earlier updates <span aria-hidden="true">+</span></summary>
+    <ul class="news-list">
+      {%- for item in site.data.news offset: news_shown %}
+      <li><time>{{ item.date }}</time><a href="#{{ item.paper }}">{{ item.text }}</a></li>
+      {%- endfor %}
+    </ul>
+  </details>
+  {%- endif %}
+</section>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-  {% for pub in site.data.publications %}
-  <tr>
-    <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">
-      <img src="{{ site.baseurl }}/tn/{{ pub.image }}" alt="{{ pub.title }}" style="width:auto; height:auto; max-width:100%;" />
-    </td>
-    <td style="padding:2.5%;width:75%;vertical-align:middle">
-      <h3>{{ pub.title }}</h3>
-      <br>
-      {{ pub.authors }}
-      <br>
-      <em>{{ pub.venue }}</em>, {{ pub.year }}
-      {% if pub.note %}<br>{{ pub.note }}{% endif %}
-      <br>
-      {%- capture links -%}
-        {% if pub.arxiv %}<a href="{{ pub.arxiv }}">arXiv</a>|{% endif %}
-        {% if pub.code %}<a href="{{ pub.code }}">code</a>|{% endif %}
-        {% if pub.website %}<a href="{{ pub.website }}">project page</a>|{% endif %}
-      {%- endcapture -%}
-      {{ links | split: "|" | join: " / " }}
-    </td>
-  </tr>
-  {% endfor %}
-</table>
+{%- assign years = site.data.publications | map: "year" | uniq %}
+<section id="publications" class="section" aria-labelledby="publications-title">
+  <div class="section-heading publication-heading">
+    <h2 id="publications-title">Publications</h2>
+    <div class="publication-filters" role="group" aria-label="Filter publications by year" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      {%- for y in years %}
+      <button type="button" data-filter="{{ y }}" aria-pressed="false">{{ y }}</button>
+      {%- endfor %}
+    </div>
+  </div>
+  <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+  <p class="pub-legend">* equal contribution</p>
 
-<br>
-<br>
+  <div class="publication-list">
+    {%- for pub in site.data.publications %}
+    {%- assign main_link = pub.website | default: pub.arxiv %}
+    {%- assign eprint = pub.arxiv | split: "/" | last %}
+    {%- assign pdf = pub.arxiv | replace: "/abs/", "/pdf/" %}
+    {%- assign bib_authors = pub.authors | strip_html | remove: "*" | split: ", " | join: " and " %}
+    <article class="publication" id="{{ pub.id }}" data-year="{{ pub.year }}" aria-labelledby="title-{{ pub.id }}">
+      <div class="publication-visual">
+        <img src="{{ site.baseurl }}/tn/{{ pub.image }}" alt="{{ pub.short }} teaser figure" loading="lazy">
+      </div>
+      <div class="publication-content">
+        <h3 id="title-{{ pub.id }}"><a href="{{ main_link }}" {{ ext }}>{{ pub.title }}</a></h3>
+        <p class="authors">{{ pub.authors }}</p>
+        <p class="venue">
+          {{ pub.venue }}, {{ pub.year }}
+          {%- if pub.award %} <span class="award">{{ pub.award }}</span>{% endif %}
+        </p>
+        <div class="paper-links">
+          {%- if pub.website %}<a href="{{ pub.website }}" {{ ext }}>Project</a>{% endif %}
+          {%- if pub.arxiv %}<a href="{{ pdf }}" {{ ext }}>Paper</a>{% endif %}
+          {%- if pub.code %}<a href="{{ pub.code }}" {{ ext }}>Code</a>{% endif %}
+          {%- if pub.arxiv %}<a href="{{ pub.arxiv }}" {{ ext }}>arXiv</a>{% endif %}
+          <button class="citation-button" data-citation="{{ pub.id }}" hidden>BibTeX</button>
+        </div>
+        <template id="citation-{{ pub.id }}">@{% if pub.booktitle %}inproceedings{% else %}misc{% endif %}{ {{- pub.id }}{{ pub.year }},
+  title = { {{- pub.title -}} },
+  author = { {{- bib_authors -}} },
+  {%- if pub.booktitle %}
+  booktitle = { {{- pub.booktitle -}} },
+  {%- endif %}
+  year = { {{- pub.year -}} },
+  {%- if pub.arxiv %}
+  eprint = { {{- eprint -}} },
+  archivePrefix = {arXiv},
+  url = { {{- pub.arxiv -}} }
+  {%- endif %}
+}</template>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-  <tr>
-    <td style="padding:2.5%;width:100%;vertical-align:middle">
-      <h2>Collaborative Projects</h2>
-      <p>
-        Industry collaborations I have worked on.
-      </p>
-    </td>
-  </tr>
-</table>
+<section id="education" class="section" aria-labelledby="education-title">
+  <div class="section-heading"><h2 id="education-title">Education</h2></div>
+  <ul class="entry-list">
+    {%- for e in site.data.education %}
+    <li class="entry">
+      {%- if e.logo %}<img class="entry-logo" src="{{ site.baseurl }}/{{ e.logo }}" alt="" width="44" height="44" loading="lazy">{% endif %}
+      <div class="entry-details">
+        <h3>{{ e.degree }} · {{ e.school }}</h3>
+        <p>{{ e.department }}</p>
+        {%- if e.advisor %}<p class="advisor">Advised by {{ e.advisor }}</p>{% endif %}
+      </div>
+      {%- if e.dates %}<span class="entry-dates">{{ e.dates }}</span>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-  {% for proj in site.data.projects %}
-  <tr>
-    <td style="padding:1.5% 2.5%;width:70%;vertical-align:top">
-      <h3>{{ proj.title }}</h3>
-      <br>
-      <em>{{ proj.partner }}</em>
-    </td>
-    <td style="padding-left:2.5%;padding-right:2.5%;width:30%;vertical-align:top;text-align:right">
-      {{ proj.dates }}
-    </td>
-  </tr>
-  {% endfor %}
-</table>
+<section id="projects" class="section" aria-labelledby="projects-title">
+  <div class="section-heading"><h2 id="projects-title">Collaborative Projects</h2></div>
+  <ul class="entry-list">
+    {%- for p in site.data.projects %}
+    <li class="entry">
+      {%- if p.logo %}<img class="entry-logo" src="{{ site.baseurl }}/{{ p.logo }}" alt="" width="44" height="44" loading="lazy">{% endif %}
+      <div class="entry-details">
+        <h3>{{ p.partner }}</h3>
+        <p>{{ p.title }}</p>
+      </div>
+      <span class="entry-dates">{{ p.dates }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

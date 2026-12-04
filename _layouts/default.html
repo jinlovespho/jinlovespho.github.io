@@ -1,38 +1,45 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>{{ site.name }} · {{ site.affiliation }}</title>
+    <meta name="author" content="{{ site.name }}">
+    <meta name="description" content="{{ site.description | strip }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ site.name }} · {{ site.affiliation }}">
+    <meta property="og:description" content="{{ site.description | strip }}">
+    <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/">
+    <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&display=swap">
+    <link rel="stylesheet" href="{{ site.baseurl }}/style.css">
+    <script src="{{ site.baseurl }}/assets/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main id="main" class="container">
+      {{ content }}
+    </main>
 
-<head>
-  <title>{{ site.name }}</title>
-  <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
-  <meta name="author" content="{{ site.name }}" />
-  <meta name="description" content="{{ site.description }}" />
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
-</head>
+    <footer class="site-footer container">
+      <p>© {{ site.time | date: "%Y" }} {{ site.name }}</p>
+      <p>Last updated {{ site.time | date: "%B %Y" }}</p>
+    </footer>
 
-<body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tr style="padding:0px">
-      <td style="padding:0px">
-
-        {{ content }}
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tr>
-            <td style="padding:0px">
-              <br>
-              <p style="text-align:center;font-size:small;">
-                Design and source code from <a style="font-size:small;" href="https://jonbarron.info">Jon Barron's website</a>
-              </p>
-            </td>
-          </tr>
-        </table>
-
-      </td>
-    </tr>
-  </table>
-</body>
-
+    <dialog id="citation-dialog" aria-labelledby="citation-title">
+      <div class="dialog-header">
+        <h2 id="citation-title">Cite this work</h2>
+        <button class="icon-button" id="close-citation" aria-label="Close citation">×</button>
+      </div>
+      <p id="citation-paper-title"></p>
+      <pre tabindex="0"><code id="citation-content"></code></pre>
+      <div class="dialog-footer">
+        <span id="copy-status" role="status" aria-live="polite"></span>
+        <button class="copy-button" id="copy-citation">Copy BibTeX</button>
+      </div>
+    </dialog>
+  </body>
 </html>

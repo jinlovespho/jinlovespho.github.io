@@ -1,0 +1,22 @@
+# Newest first. `logo` (optional) is a path such as images/logos/kaist.png, shown at 44x44.
+# `advisor` may contain HTML links. Blank `dates` don't render.
+- degree: "Ph.D."
+  school: "KAIST"
+  department: "Kim Jaechul Graduate School of AI"
+  advisor: '<a href="https://cvlab.kaist.ac.kr/members/faculty" target="_blank" rel="noopener noreferrer">Prof. Seungryong Kim</a>'
+  dates:
+  logo:
+
+- degree: "M.S."
+  school: "Korea University"
+  department: "Computer Science and Engineering"
+  advisor:
+  dates: "2026"
+  logo:
+
+- degree: "B.S."
+  school: "Korea University"
+  department: "Electrical Engineering"
+  advisor:
+  dates: "2023"
+  logo:
