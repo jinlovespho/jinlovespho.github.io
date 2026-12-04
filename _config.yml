@@ -17,6 +17,7 @@ url: "https://jinlovespho.github.io"
 baseurl: ""
 
 news_font_size: 16
+avatar_size: 220 # profile photo diameter in px (desktop)
 # Text sizes in px (the editor's "Text sizes" panel). News size is news_font_size above.
 font_sizes:
   name: 24

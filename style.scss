@@ -38,7 +38,7 @@ img { display: block; max-width: 100%; }
 main.container { max-width: none; }
 .layout { display: grid; grid-template-columns: minmax(296px, 1fr) minmax(0, 940px) minmax(0, 1fr); align-items: start; padding-top: 56px; }
 .sidebar { position: sticky; top: 32px; width: 232px; margin-right: 64px; justify-self: end; }
-.avatar { width: 176px; height: 176px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 0 0 1px var(--line), 0 6px 18px rgba(0, 0, 0, 0.08); }
+.avatar { width: var(--avatar-size, 220px); height: var(--avatar-size, 220px); border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 0 0 1px var(--line), 0 6px 18px rgba(0, 0, 0, 0.08); }
 .side-name { font-size: var(--fs-name, 24px); line-height: 1.25; margin: 18px 0 6px; }
 .side-role { color: var(--soft); font-size: var(--fs-role, 14.5px); line-height: 1.5; }
 .side-links { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 4px; }
