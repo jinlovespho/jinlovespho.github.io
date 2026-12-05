@@ -23,6 +23,7 @@ Or edit the files directly:
 | Other text sizes (name, headings, About heading, paper titles, …) | `font_sizes` in `_config.yml` |
 | Section headings (About, News, …, sidebar labels) | `section_titles` in `_config.yml` |
 | Research-interest tags (sidebar) | `interests` in `_config.yml` |
+| Visitor counts (sidebar: past week, past month, total) | `goatcounter` in `_config.yml` (your GoatCounter code; blank hides them) |
 | Publications (venue text, links; BibTeX is generated) | `_data/publications.yml` |
 | Education | `_data/education.yml` |
 | Industry projects | `_data/projects.yml` |

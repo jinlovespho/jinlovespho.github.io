@@ -68,3 +68,16 @@ copyButton.addEventListener('click', async () => {
     copyStatus.textContent = 'Text selected. Press ⌘C or Ctrl+C to copy.';
   }
 });
+
+// Visitor counts from GoatCounter (shown only when goatcounter is set in _config.yml).
+// Counts are unique visitors to the whole site; GoatCounter caches them for up to 4 hours.
+const visitors = document.querySelector('#visitors');
+if (visitors) {
+  const base = visitors.dataset.goatcounter + '/counter/TOTAL.json';
+  const cells = [...visitors.querySelectorAll('[data-start]')];
+  Promise.all(cells.map((cell) =>
+    fetch(cell.dataset.start ? `${base}?start=${cell.dataset.start}` : base)
+      .then((r) => (r.ok ? r.json() : r.status === 404 ? { count: '0' } : Promise.reject(r.status)))
+      .then((d) => { cell.textContent = d.count; })
+  )).then(() => { visitors.hidden = false; }, () => {});
+}

@@ -41,6 +41,16 @@ layout: default
         {%- endif %}
       </div>
     </div>
+    {%- if site.goatcounter %}
+    <div class="side-block visitors" id="visitors" data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com" hidden>
+      <p class="side-label">{{ site.section_titles.visitors | default: "Visitors" }}</p>
+      <dl class="visit-stats">
+        <div><dt>past week</dt><dd data-start="week">–</dd></div>
+        <div><dt>past month</dt><dd data-start="month">–</dd></div>
+        <div><dt>total</dt><dd data-start="">–</dd></div>
+      </dl>
+    </div>
+    {%- endif %}
   </div>
 </aside>
 

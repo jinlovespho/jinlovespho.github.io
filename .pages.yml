@@ -65,6 +65,7 @@ content:
           - { name: publications, label: Publications, type: string }
           - { name: education, label: Education, type: string }
           - { name: projects, label: Industry projects, type: string }
+          - { name: visitors, label: Visitors (sidebar), type: string }
       - name: email
         label: Email
         type: string
@@ -79,6 +80,10 @@ content:
         label: X (Twitter) handle
         type: string
         description: The part after x.com/. Leave blank to hide the button.
+      - name: goatcounter
+        label: GoatCounter code
+        type: string
+        description: The NAME in NAME.goatcounter.com. Shows visitor counts (past week, past month, total) in the sidebar. Leave blank to hide them.
       - name: scholar
         label: Google Scholar ID
         type: string

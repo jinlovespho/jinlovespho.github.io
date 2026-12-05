@@ -48,10 +48,13 @@ section_titles:
   projects: Industry Projects
   interests: Research interests
   contact: Contact
+  visitors: Visitors
 email: msjchr@kaist.ac.kr
 github: jinlovespho
 linkedin: jinlovespho
 x: jinlovesph0 # X (Twitter) handle, the part after x.com/
+# GoatCounter code (the NAME in NAME.goatcounter.com) for the sidebar visitor counts; blank hides them
+goatcounter:
 scholar:
 cv:
 
