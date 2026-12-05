@@ -75,6 +75,10 @@ content:
         label: LinkedIn username
         type: string
         description: The part after linkedin.com/in/
+      - name: x
+        label: X (Twitter) handle
+        type: string
+        description: The part after x.com/. Leave blank to hide the button.
       - name: scholar
         label: Google Scholar ID
         type: string
