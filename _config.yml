@@ -11,7 +11,7 @@ avatar: /images/prof_pic.jpg
 bio: |-
   Ph.D. student at [KAIST AI](https://gsai.kaist.ac.kr/), advised by [Prof. Seungryong Kim](https://cvlab.kaist.ac.kr/members/faculty) ([CVLAB](https://cvlab.kaist.ac.kr/)).
 
-  I build robust visual intelligence for the real world. My work spans visual correspondence, image restoration, and multi-view 3D, and now extends to robot foundation models.
+  I build robust visual intelligence for the real world. My work spans visual correspondence, image restoration, and 3D reconstruction, and now extends to robot foundation models.
 
 url: "https://jinlovespho.github.io"
 baseurl: ""
