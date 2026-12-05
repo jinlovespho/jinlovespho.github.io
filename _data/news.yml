@@ -1,8 +1,8 @@
-- date: "2026/07"
-  text: "Started an internship at **MAUM AI** to extend my research into robotics !"
 - date: "2026/09"
   text: "**GARD** accepted to **NeurIPS’2026** as a poster!"
   paper: gard
+- date: "2026/07"
+  text: "Started an internship at **MAUM AI** to extend my research into robotics !"
 - date: "2026/01"
   text: "**TAIR** accepted to **ICLR 2026** as a poster!"
   paper: tair
