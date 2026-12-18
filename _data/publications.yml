@@ -1,3 +1,14 @@
+- id: cooke
+  short: COOK-E
+  title: "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+  image: /tn/cooke.jpg
+  authors: "Jin Hyeon Kim*, Seonghu Jeon*, Hyunkoo Lee*, Tongmin Kim*, Junsu Kim*, MinSeo Kim*, Jiwon Kang*, Junhyeok Choi*, Suhwan Choi*, Jaeyoon Jung*, Woojin Cheong*, Jaeeun Lee*, Kyochul Jang, Jisang Han, Hyeongmin Lee, Yuke Zhu, Danfei Xu, Jiajun Wu, Marc Pollefeys, Sunghwan Hong, Youngjae Yu, Seungryong Kim, Yunsung Lee"
+  venue: "arXiv 2026"
+  year: 2026
+  arxiv: https://arxiv.org/abs/2612.27404
+  code: https://github.com/worv-ai/COOK-E
+  website: https://worv-ai.github.io/COOK-E/
+
 - id: gard
   short: GARD
   title: "GARD: Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction"

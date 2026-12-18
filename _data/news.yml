@@ -1,3 +1,6 @@
+- date: "2026.12"
+  text: "**COOK-E**, a benchmark for human-robot collaboration in long-horizon kitchen tasks, released on arXiv."
+  paper: cooke
 - date: "2026.09"
   text: "**GARD** accepted to **NeurIPS’2026** as a poster!"
   paper: gard
