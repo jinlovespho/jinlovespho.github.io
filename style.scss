@@ -100,7 +100,7 @@ h2 { font-size: var(--fs-headings, 21px); line-height: 1.4; }
 // in publications.yml picks which part stays in view (e.g. "left", "top", "30% 50%").
 .publication-visual { aspect-ratio: 16 / 10; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); }
 .publication-visual img { width: 100%; height: 100%; object-fit: cover; }
-.publication h3 { font-size: var(--fs-paper-title, 16.5px); line-height: 1.4; margin-bottom: 5px; }
+.publication h3 { font-size: var(--fs-paper-title, 15.5px); line-height: 1.4; margin-bottom: 5px; text-wrap: pretty; }
 .publication h3 a { color: var(--ink); }
 .publication h3 a:hover { color: var(--link); text-decoration: none; }
 .authors { color: var(--soft); font-size: var(--fs-authors, 14px); line-height: 1.6; }

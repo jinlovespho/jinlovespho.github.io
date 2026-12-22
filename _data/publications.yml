@@ -9,6 +9,28 @@
   code: https://github.com/worv-ai/COOK-E
   website: https://worv-ai.github.io/COOK-E/
 
+- id: diff3r
+  short: DiFF3R
+  title: "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion"
+  image: /tn/diff3r.jpg
+  authors: "Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim, Jihye Park, Hyunhee Park, Minkyu Park, Hyungju Chun, Jeany Son, Seungryong Kim"
+  venue: "arXiv 2026"
+  year: 2026
+  arxiv: https://arxiv.org/abs/2612.15485
+  website: https://cvlab-kaist.github.io/DiFF3R/
+
+- id: collaparte
+  short: CollaParte
+  title: "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners"
+  image: /tn/collaparte.jpg
+  image_position: left
+  authors: "Hyeongmin Lee*, Seonghu Jeon*, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee"
+  venue: "arXiv 2026"
+  year: 2026
+  arxiv: https://arxiv.org/abs/2612.17541
+  code: https://github.com/worv-ai/collaparte
+  website: https://worv-ai.github.io/collaparte/
+
 - id: gard
   short: GARD
   title: "GARD: Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction"
