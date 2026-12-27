@@ -56,7 +56,7 @@ x: jinlovesph0 # X (Twitter) handle, the part after x.com/
 # GoatCounter code (the NAME in NAME.goatcounter.com) for the sidebar visitor counts; blank hides them
 goatcounter:
 scholar:
-cv:
+cv: https://docs.google.com/document/d/1bISaa_59gQIhkdM3T9DzpSpeBK3NUaVfpuMdhfgNuN0/preview
 
 kramdown:
   input: GFM
