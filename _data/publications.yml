@@ -75,6 +75,7 @@
   authors: "Yeji Choi, Jinhyeok Choi, Jaewon Min, Minkyung Kwon, Jin Hyeon Kim, Seungryong Kim"
   venue: "arXiv 2026"
   year: 2026
+  arxiv: https://arxiv.org/abs/2606.27659
   code: https://github.com/cvlab-kaist/GeoFace
   website: https://cvlab-kaist.github.io/GeoFace/
 
