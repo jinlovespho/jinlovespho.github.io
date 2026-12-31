@@ -2,7 +2,7 @@
   short: WoRV-0
   title: "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
   image: /tn/worv0.jpg
-  authors: "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong, Yunsung Lee"
+  authors: "Suhwan Choi*, Jaeyoon Jung*, Seonghu Jeon*, Woojin Cheong*, MinSeo Kim*, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong*, Yunsung Lee*"
   venue: "arXiv 2026"
   year: 2026
   arxiv: https://arxiv.org/abs/2612.47164
