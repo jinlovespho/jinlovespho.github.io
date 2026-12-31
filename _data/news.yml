@@ -1,4 +1,7 @@
 - date: "2026.12"
+  text: "**WoRV-0**, a 9B vision-language model for native robot control with memory and reasoning, released on arXiv."
+  paper: worv0
+- date: "2026.12"
   text: "**COOK-E**, a benchmark for human-robot collaboration in long-horizon kitchen tasks, released on arXiv."
   paper: cooke
 - date: "2026.09"
