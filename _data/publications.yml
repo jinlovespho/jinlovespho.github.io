@@ -1,14 +1,3 @@
-- id: worv0
-  short: WoRV-0
-  title: "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
-  image: /tn/worv0.jpg
-  authors: "Suhwan Choi*, Jaeyoon Jung*, Seonghu Jeon*, Woojin Cheong*, MinSeo Kim*, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong*, Yunsung Lee*"
-  venue: "arXiv 2026"
-  year: 2026
-  arxiv: https://arxiv.org/abs/2612.47164
-  code: https://github.com/worv-ai/WoRV-0
-  website: https://worv-ai.github.io/worv-0/
-
 - id: cooke
   short: COOK-E
   title: "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
@@ -19,6 +8,17 @@
   arxiv: https://arxiv.org/abs/2612.27404
   code: https://github.com/worv-ai/COOK-E
   website: https://worv-ai.github.io/COOK-E/
+
+- id: worv0
+  short: WoRV-0
+  title: "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
+  image: /tn/worv0.jpg
+  authors: "Suhwan Choi*, Jaeyoon Jung*, Seonghu Jeon*, Woojin Cheong*, MinSeo Kim*, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong*, Yunsung Lee*"
+  venue: "arXiv 2026"
+  year: 2026
+  arxiv: https://arxiv.org/abs/2612.47164
+  code: https://github.com/worv-ai/WoRV-0
+  website: https://worv-ai.github.io/worv-0/
 
 - id: diff3r
   short: DiFF3R
